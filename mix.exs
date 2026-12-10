@@ -73,7 +73,7 @@ defmodule Leitor.MixProject do
       {:heroicons,
        github: "tailwindlabs/heroicons", tag: "v2.2.0", sparse: "optimized", app: false, compile: false, depth: 1},
       {:swoosh, "~> 1.16"},
-      {:mdex, "~> 0.14.2"},
+      {:mdex, "~> 0.15.0"},
       {:lumis, "~> 0.10.3"},
       {:lumis_wasm_bundle_web, "~> 0.1.0"},
       {:lumis_wasm_elixir, "~> 0.26"},
